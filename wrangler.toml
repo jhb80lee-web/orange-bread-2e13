@@ -1,0 +1,10 @@
+name = "orange-bread-2e13"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+
+[vars]
+CORS_ORIGIN = "*"
+
+[[r2_buckets]]
+binding = "AML_BUCKET"
+bucket_name = "aml-storage"
